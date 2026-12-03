@@ -1,5 +1,65 @@
 [
   {
+    "data_evento": "2026-12-02",
+    "faixa_hora": "11:00",
+    "carteira": "Amigável",
+    "canal": "RECEPTIVO",
+    "kpi_alo": 0,
+    "kpi_cpc": 0,
+    "kpi_cpca": 0,
+    "kpi_acordos": 0,
+    "kpi_promessas": 0,
+    "kpi_renegociacao": 0
+  },
+  {
+    "data_evento": "2026-12-02",
+    "faixa_hora": "12:00",
+    "carteira": "Amigável",
+    "canal": "RECEPTIVO",
+    "kpi_alo": 2,
+    "kpi_cpc": 1,
+    "kpi_cpca": 1,
+    "kpi_acordos": 0,
+    "kpi_promessas": 0,
+    "kpi_renegociacao": 0
+  },
+  {
+    "data_evento": "2026-12-02",
+    "faixa_hora": "13:00",
+    "carteira": "Amigável",
+    "canal": "RECEPTIVO",
+    "kpi_alo": 0,
+    "kpi_cpc": 0,
+    "kpi_cpca": 0,
+    "kpi_acordos": 0,
+    "kpi_promessas": 0,
+    "kpi_renegociacao": 0
+  },
+  {
+    "data_evento": "2026-12-02",
+    "faixa_hora": "14:00",
+    "carteira": "Amigável",
+    "canal": "RECEPTIVO",
+    "kpi_alo": 1,
+    "kpi_cpc": 1,
+    "kpi_cpca": 1,
+    "kpi_acordos": 0,
+    "kpi_promessas": 0,
+    "kpi_renegociacao": 0
+  },
+  {
+    "data_evento": "2026-12-02",
+    "faixa_hora": "16:00",
+    "carteira": "Amigável",
+    "canal": "RECEPTIVO",
+    "kpi_alo": 1,
+    "kpi_cpc": 0,
+    "kpi_cpca": 0,
+    "kpi_acordos": 0,
+    "kpi_promessas": 0,
+    "kpi_renegociacao": 0
+  },
+  {
     "data_evento": "2026-12-01",
     "faixa_hora": "14:00",
     "carteira": "Amigável",
