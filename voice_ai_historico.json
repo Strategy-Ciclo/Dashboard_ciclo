@@ -2,6 +2,7 @@
   {
     "data_dialogo":"2026-12-02",
     "segmento":"Amigável",
+    "total_tentativas":602694.0,
     "total_atendimentos":8166,
     "total_alo":8166,
     "total_cpc":744,
@@ -13,6 +14,7 @@
   {
     "data_dialogo":"2026-12-02",
     "segmento":"Hard",
+    "total_tentativas":11855.0,
     "total_atendimentos":249,
     "total_alo":249,
     "total_cpc":25,
@@ -24,6 +26,7 @@
   {
     "data_dialogo":"2026-12-01",
     "segmento":"Amigável",
+    "total_tentativas":379364.0,
     "total_atendimentos":5963,
     "total_alo":5963,
     "total_cpc":579,
@@ -35,6 +38,7 @@
   {
     "data_dialogo":"2026-12-01",
     "segmento":"Hard",
+    "total_tentativas":8022.0,
     "total_atendimentos":195,
     "total_alo":195,
     "total_cpc":22,
@@ -46,6 +50,7 @@
   {
     "data_dialogo":"2026-11-30",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":7973,
     "total_alo":7973,
     "total_cpc":752,
@@ -57,6 +62,7 @@
   {
     "data_dialogo":"2026-11-30",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":313,
     "total_alo":313,
     "total_cpc":35,
@@ -68,6 +74,7 @@
   {
     "data_dialogo":"2026-11-28",
     "segmento":"Amigável",
+    "total_tentativas":318752.0,
     "total_atendimentos":2854,
     "total_alo":2854,
     "total_cpc":237,
@@ -79,6 +86,7 @@
   {
     "data_dialogo":"2026-11-28",
     "segmento":"Hard",
+    "total_tentativas":8679.0,
     "total_atendimentos":170,
     "total_alo":170,
     "total_cpc":14,
@@ -90,6 +98,7 @@
   {
     "data_dialogo":"2026-11-27",
     "segmento":"Hard",
+    "total_tentativas":20792.0,
     "total_atendimentos":334,
     "total_alo":334,
     "total_cpc":35,
@@ -101,6 +110,7 @@
   {
     "data_dialogo":"2026-11-27",
     "segmento":"Amigável",
+    "total_tentativas":590224.0,
     "total_atendimentos":6145,
     "total_alo":6145,
     "total_cpc":546,
@@ -112,6 +122,7 @@
   {
     "data_dialogo":"2026-11-26",
     "segmento":"Hard",
+    "total_tentativas":11702.0,
     "total_atendimentos":194,
     "total_alo":194,
     "total_cpc":15,
@@ -123,6 +134,7 @@
   {
     "data_dialogo":"2026-11-26",
     "segmento":"Não classificado",
+    "total_tentativas":null,
     "total_atendimentos":3,
     "total_alo":3,
     "total_cpc":0,
@@ -134,6 +146,7 @@
   {
     "data_dialogo":"2026-11-26",
     "segmento":"Amigável",
+    "total_tentativas":466892.0,
     "total_atendimentos":4658,
     "total_alo":4658,
     "total_cpc":412,
@@ -145,6 +158,7 @@
   {
     "data_dialogo":"2026-11-25",
     "segmento":"Hard",
+    "total_tentativas":32901.0,
     "total_atendimentos":450,
     "total_alo":450,
     "total_cpc":5,
@@ -156,6 +170,7 @@
   {
     "data_dialogo":"2026-11-25",
     "segmento":"Amigável",
+    "total_tentativas":508945.0,
     "total_atendimentos":4317,
     "total_alo":4317,
     "total_cpc":152,
@@ -167,6 +182,7 @@
   {
     "data_dialogo":"2026-11-24",
     "segmento":"Amigável",
+    "total_tentativas":8.0,
     "total_atendimentos":4101,
     "total_alo":4101,
     "total_cpc":83,
@@ -178,6 +194,7 @@
   {
     "data_dialogo":"2026-11-24",
     "segmento":"Não classificado",
+    "total_tentativas":1.0,
     "total_atendimentos":1,
     "total_alo":1,
     "total_cpc":0,
@@ -189,6 +206,7 @@
   {
     "data_dialogo":"2026-11-24",
     "segmento":"Hard",
+    "total_tentativas":44737.0,
     "total_atendimentos":2047,
     "total_alo":2047,
     "total_cpc":37,
@@ -200,6 +218,7 @@
   {
     "data_dialogo":"2026-11-23",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":2336,
     "total_alo":2336,
     "total_cpc":37,
@@ -211,6 +230,7 @@
   {
     "data_dialogo":"2026-11-23",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":2931,
     "total_alo":2931,
     "total_cpc":42,
@@ -222,6 +242,7 @@
   {
     "data_dialogo":"2026-11-21",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":207,
     "total_alo":207,
     "total_cpc":2,
@@ -233,6 +254,7 @@
   {
     "data_dialogo":"2026-11-21",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":1276,
     "total_alo":1276,
     "total_cpc":13,
@@ -244,6 +266,7 @@
   {
     "data_dialogo":"2026-11-19",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":2163,
     "total_alo":2163,
     "total_cpc":30,
@@ -255,6 +278,7 @@
   {
     "data_dialogo":"2026-11-19",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":1689,
     "total_alo":1689,
     "total_cpc":18,
@@ -266,6 +290,7 @@
   {
     "data_dialogo":"2026-11-18",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":1919,
     "total_alo":1919,
     "total_cpc":27,
@@ -277,6 +302,7 @@
   {
     "data_dialogo":"2026-11-18",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":2179,
     "total_alo":2179,
     "total_cpc":29,
@@ -288,6 +314,7 @@
   {
     "data_dialogo":"2026-11-17",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":1803,
     "total_alo":1803,
     "total_cpc":28,
@@ -299,6 +326,7 @@
   {
     "data_dialogo":"2026-11-17",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":1820,
     "total_alo":1820,
     "total_cpc":28,
@@ -310,6 +338,7 @@
   {
     "data_dialogo":"2026-11-16",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":1283,
     "total_alo":1283,
     "total_cpc":11,
@@ -321,6 +350,7 @@
   {
     "data_dialogo":"2026-11-16",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":1381,
     "total_alo":1381,
     "total_cpc":17,
@@ -332,6 +362,7 @@
   {
     "data_dialogo":"2026-11-14",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":680,
     "total_alo":680,
     "total_cpc":4,
@@ -343,6 +374,7 @@
   {
     "data_dialogo":"2026-11-14",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":587,
     "total_alo":587,
     "total_cpc":4,
@@ -354,6 +386,7 @@
   {
     "data_dialogo":"2026-11-13",
     "segmento":"Não classificado",
+    "total_tentativas":null,
     "total_atendimentos":2,
     "total_alo":2,
     "total_cpc":0,
@@ -365,6 +398,7 @@
   {
     "data_dialogo":"2026-11-13",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":1136,
     "total_alo":1136,
     "total_cpc":13,
@@ -376,6 +410,7 @@
   {
     "data_dialogo":"2026-11-13",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":1301,
     "total_alo":1301,
     "total_cpc":11,
@@ -387,6 +422,7 @@
   {
     "data_dialogo":"2026-11-12",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":1366,
     "total_alo":1366,
     "total_cpc":31,
@@ -398,6 +434,7 @@
   {
     "data_dialogo":"2026-11-12",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":1093,
     "total_alo":1093,
     "total_cpc":16,
@@ -409,6 +446,7 @@
   {
     "data_dialogo":"2026-11-11",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":1044,
     "total_alo":1044,
     "total_cpc":15,
@@ -420,6 +458,7 @@
   {
     "data_dialogo":"2026-11-11",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":1243,
     "total_alo":1243,
     "total_cpc":26,
@@ -431,6 +470,7 @@
   {
     "data_dialogo":"2026-11-10",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":1542,
     "total_alo":1542,
     "total_cpc":28,
@@ -442,6 +482,7 @@
   {
     "data_dialogo":"2026-11-10",
     "segmento":"Não classificado",
+    "total_tentativas":null,
     "total_atendimentos":1,
     "total_alo":1,
     "total_cpc":0,
@@ -453,6 +494,7 @@
   {
     "data_dialogo":"2026-11-10",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":1190,
     "total_alo":1190,
     "total_cpc":21,
@@ -464,6 +506,7 @@
   {
     "data_dialogo":"2026-11-09",
     "segmento":"Não classificado",
+    "total_tentativas":null,
     "total_atendimentos":1,
     "total_alo":1,
     "total_cpc":0,
@@ -475,6 +518,7 @@
   {
     "data_dialogo":"2026-11-09",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":156,
     "total_alo":156,
     "total_cpc":3,
@@ -486,6 +530,7 @@
   {
     "data_dialogo":"2026-11-09",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":2443,
     "total_alo":2443,
     "total_cpc":31,
@@ -497,6 +542,7 @@
   {
     "data_dialogo":"2026-11-07",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":104,
     "total_alo":104,
     "total_cpc":0,
@@ -508,6 +554,7 @@
   {
     "data_dialogo":"2026-11-07",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":1163,
     "total_alo":1163,
     "total_cpc":18,
@@ -519,6 +566,7 @@
   {
     "data_dialogo":"2026-11-06",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":234,
     "total_alo":234,
     "total_cpc":4,
@@ -530,6 +578,7 @@
   {
     "data_dialogo":"2026-11-06",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":2207,
     "total_alo":2207,
     "total_cpc":40,
@@ -541,6 +590,7 @@
   {
     "data_dialogo":"2026-11-05",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":207,
     "total_alo":207,
     "total_cpc":4,
@@ -552,6 +602,7 @@
   {
     "data_dialogo":"2026-11-05",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":2466,
     "total_alo":2466,
     "total_cpc":37,
@@ -563,6 +614,7 @@
   {
     "data_dialogo":"2026-11-05",
     "segmento":"Não classificado",
+    "total_tentativas":null,
     "total_atendimentos":1,
     "total_alo":1,
     "total_cpc":1,
@@ -574,6 +626,7 @@
   {
     "data_dialogo":"2026-11-04",
     "segmento":"Não classificado",
+    "total_tentativas":null,
     "total_atendimentos":3,
     "total_alo":3,
     "total_cpc":0,
@@ -585,6 +638,7 @@
   {
     "data_dialogo":"2026-11-04",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":2320,
     "total_alo":2320,
     "total_cpc":109,
@@ -596,6 +650,7 @@
   {
     "data_dialogo":"2026-11-04",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":206,
     "total_alo":206,
     "total_cpc":4,
@@ -607,6 +662,7 @@
   {
     "data_dialogo":"2026-11-03",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":141,
     "total_alo":141,
     "total_cpc":1,
@@ -618,6 +674,7 @@
   {
     "data_dialogo":"2026-11-03",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":1531,
     "total_alo":1531,
     "total_cpc":41,
@@ -629,6 +686,7 @@
   {
     "data_dialogo":"2026-10-30",
     "segmento":"Hard",
+    "total_tentativas":null,
     "total_atendimentos":6,
     "total_alo":6,
     "total_cpc":2,
@@ -640,6 +698,7 @@
   {
     "data_dialogo":"2026-10-30",
     "segmento":"Amigável",
+    "total_tentativas":null,
     "total_atendimentos":49,
     "total_alo":49,
     "total_cpc":11,
@@ -651,6 +710,7 @@
   {
     "data_dialogo":"2026-10-30",
     "segmento":"Não classificado",
+    "total_tentativas":null,
     "total_atendimentos":2,
     "total_alo":2,
     "total_cpc":0,
