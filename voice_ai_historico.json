@@ -1,14 +1,26 @@
 [
   {
-    "data_dialogo":"2026-12-02",
+    "data_dialogo":"2026-12-03",
     "segmento":"Amigável",
-    "total_tentativas":602694.0,
-    "total_atendimentos":8166,
-    "total_alo":8166,
-    "total_cpc":744,
-    "total_cpca":735,
+    "total_tentativas":668667.0,
+    "total_atendimentos":7228,
+    "total_alo":7228,
+    "total_cpc":580,
+    "total_cpca":569,
     "total_promessas":45,
     "promessas_a_vista":45,
+    "promessas_renegociacao":0
+  },
+  {
+    "data_dialogo":"2026-12-03",
+    "segmento":"Hard",
+    "total_tentativas":13387.0,
+    "total_atendimentos":221,
+    "total_alo":221,
+    "total_cpc":23,
+    "total_cpca":21,
+    "total_promessas":0,
+    "promessas_a_vista":0,
     "promessas_renegociacao":0
   },
   {
@@ -24,15 +36,15 @@
     "promessas_renegociacao":0
   },
   {
-    "data_dialogo":"2026-12-01",
+    "data_dialogo":"2026-12-02",
     "segmento":"Amigável",
-    "total_tentativas":379364.0,
-    "total_atendimentos":5963,
-    "total_alo":5963,
-    "total_cpc":579,
-    "total_cpca":534,
-    "total_promessas":37,
-    "promessas_a_vista":37,
+    "total_tentativas":602694.0,
+    "total_atendimentos":8166,
+    "total_alo":8166,
+    "total_cpc":744,
+    "total_cpca":735,
+    "total_promessas":45,
+    "promessas_a_vista":45,
     "promessas_renegociacao":0
   },
   {
@@ -48,15 +60,15 @@
     "promessas_renegociacao":0
   },
   {
-    "data_dialogo":"2026-11-30",
+    "data_dialogo":"2026-12-01",
     "segmento":"Amigável",
-    "total_tentativas":null,
-    "total_atendimentos":7973,
-    "total_alo":7973,
-    "total_cpc":752,
-    "total_cpca":715,
-    "total_promessas":48,
-    "promessas_a_vista":48,
+    "total_tentativas":379364.0,
+    "total_atendimentos":5963,
+    "total_alo":5963,
+    "total_cpc":579,
+    "total_cpca":534,
+    "total_promessas":37,
+    "promessas_a_vista":37,
     "promessas_renegociacao":0
   },
   {
@@ -69,6 +81,18 @@
     "total_cpca":35,
     "total_promessas":2,
     "promessas_a_vista":2,
+    "promessas_renegociacao":0
+  },
+  {
+    "data_dialogo":"2026-11-30",
+    "segmento":"Amigável",
+    "total_tentativas":null,
+    "total_atendimentos":7973,
+    "total_alo":7973,
+    "total_cpc":752,
+    "total_cpca":715,
+    "total_promessas":48,
+    "promessas_a_vista":48,
     "promessas_renegociacao":0
   },
   {
@@ -133,18 +157,6 @@
   },
   {
     "data_dialogo":"2026-11-26",
-    "segmento":"Não classificado",
-    "total_tentativas":null,
-    "total_atendimentos":3,
-    "total_alo":3,
-    "total_cpc":0,
-    "total_cpca":0,
-    "total_promessas":0,
-    "promessas_a_vista":0,
-    "promessas_renegociacao":0
-  },
-  {
-    "data_dialogo":"2026-11-26",
     "segmento":"Amigável",
     "total_tentativas":466892.0,
     "total_atendimentos":4658,
@@ -154,6 +166,18 @@
     "total_promessas":29,
     "promessas_a_vista":23,
     "promessas_renegociacao":6
+  },
+  {
+    "data_dialogo":"2026-11-26",
+    "segmento":"Não classificado",
+    "total_tentativas":null,
+    "total_atendimentos":3,
+    "total_alo":3,
+    "total_cpc":0,
+    "total_cpca":0,
+    "total_promessas":0,
+    "promessas_a_vista":0,
+    "promessas_renegociacao":0
   },
   {
     "data_dialogo":"2026-11-25",
@@ -181,18 +205,6 @@
   },
   {
     "data_dialogo":"2026-11-24",
-    "segmento":"Amigável",
-    "total_tentativas":8.0,
-    "total_atendimentos":4101,
-    "total_alo":4101,
-    "total_cpc":83,
-    "total_cpca":81,
-    "total_promessas":16,
-    "promessas_a_vista":13,
-    "promessas_renegociacao":3
-  },
-  {
-    "data_dialogo":"2026-11-24",
     "segmento":"Não classificado",
     "total_tentativas":1.0,
     "total_atendimentos":1,
@@ -202,6 +214,18 @@
     "total_promessas":0,
     "promessas_a_vista":0,
     "promessas_renegociacao":0
+  },
+  {
+    "data_dialogo":"2026-11-24",
+    "segmento":"Amigável",
+    "total_tentativas":8.0,
+    "total_atendimentos":4101,
+    "total_alo":4101,
+    "total_cpc":83,
+    "total_cpca":81,
+    "total_promessas":16,
+    "promessas_a_vista":13,
+    "promessas_renegociacao":3
   },
   {
     "data_dialogo":"2026-11-24",
@@ -265,18 +289,6 @@
   },
   {
     "data_dialogo":"2026-11-19",
-    "segmento":"Amigável",
-    "total_tentativas":null,
-    "total_atendimentos":2163,
-    "total_alo":2163,
-    "total_cpc":30,
-    "total_cpca":30,
-    "total_promessas":3,
-    "promessas_a_vista":2,
-    "promessas_renegociacao":1
-  },
-  {
-    "data_dialogo":"2026-11-19",
     "segmento":"Hard",
     "total_tentativas":null,
     "total_atendimentos":1689,
@@ -288,15 +300,15 @@
     "promessas_renegociacao":0
   },
   {
-    "data_dialogo":"2026-11-18",
-    "segmento":"Hard",
+    "data_dialogo":"2026-11-19",
+    "segmento":"Amigável",
     "total_tentativas":null,
-    "total_atendimentos":1919,
-    "total_alo":1919,
-    "total_cpc":27,
-    "total_cpca":25,
-    "total_promessas":1,
-    "promessas_a_vista":0,
+    "total_atendimentos":2163,
+    "total_alo":2163,
+    "total_cpc":30,
+    "total_cpca":30,
+    "total_promessas":3,
+    "promessas_a_vista":2,
     "promessas_renegociacao":1
   },
   {
@@ -310,6 +322,18 @@
     "total_promessas":5,
     "promessas_a_vista":2,
     "promessas_renegociacao":3
+  },
+  {
+    "data_dialogo":"2026-11-18",
+    "segmento":"Hard",
+    "total_tentativas":null,
+    "total_atendimentos":1919,
+    "total_alo":1919,
+    "total_cpc":27,
+    "total_cpca":25,
+    "total_promessas":1,
+    "promessas_a_vista":0,
+    "promessas_renegociacao":1
   },
   {
     "data_dialogo":"2026-11-17",
@@ -361,10 +385,10 @@
   },
   {
     "data_dialogo":"2026-11-14",
-    "segmento":"Hard",
+    "segmento":"Amigável",
     "total_tentativas":null,
-    "total_atendimentos":680,
-    "total_alo":680,
+    "total_atendimentos":587,
+    "total_alo":587,
     "total_cpc":4,
     "total_cpca":0,
     "total_promessas":0,
@@ -373,10 +397,10 @@
   },
   {
     "data_dialogo":"2026-11-14",
-    "segmento":"Amigável",
+    "segmento":"Hard",
     "total_tentativas":null,
-    "total_atendimentos":587,
-    "total_alo":587,
+    "total_atendimentos":680,
+    "total_alo":680,
     "total_cpc":4,
     "total_cpca":0,
     "total_promessas":0,
@@ -421,18 +445,6 @@
   },
   {
     "data_dialogo":"2026-11-12",
-    "segmento":"Hard",
-    "total_tentativas":null,
-    "total_atendimentos":1366,
-    "total_alo":1366,
-    "total_cpc":31,
-    "total_cpca":31,
-    "total_promessas":1,
-    "promessas_a_vista":0,
-    "promessas_renegociacao":1
-  },
-  {
-    "data_dialogo":"2026-11-12",
     "segmento":"Amigável",
     "total_tentativas":null,
     "total_atendimentos":1093,
@@ -442,6 +454,18 @@
     "total_promessas":6,
     "promessas_a_vista":3,
     "promessas_renegociacao":3
+  },
+  {
+    "data_dialogo":"2026-11-12",
+    "segmento":"Hard",
+    "total_tentativas":null,
+    "total_atendimentos":1366,
+    "total_alo":1366,
+    "total_cpc":31,
+    "total_cpca":31,
+    "total_promessas":1,
+    "promessas_a_vista":0,
+    "promessas_renegociacao":1
   },
   {
     "data_dialogo":"2026-11-11",
@@ -469,18 +493,6 @@
   },
   {
     "data_dialogo":"2026-11-10",
-    "segmento":"Hard",
-    "total_tentativas":null,
-    "total_atendimentos":1542,
-    "total_alo":1542,
-    "total_cpc":28,
-    "total_cpca":28,
-    "total_promessas":1,
-    "promessas_a_vista":1,
-    "promessas_renegociacao":0
-  },
-  {
-    "data_dialogo":"2026-11-10",
     "segmento":"Não classificado",
     "total_tentativas":null,
     "total_atendimentos":1,
@@ -489,6 +501,18 @@
     "total_cpca":0,
     "total_promessas":0,
     "promessas_a_vista":0,
+    "promessas_renegociacao":0
+  },
+  {
+    "data_dialogo":"2026-11-10",
+    "segmento":"Hard",
+    "total_tentativas":null,
+    "total_atendimentos":1542,
+    "total_alo":1542,
+    "total_cpc":28,
+    "total_cpca":28,
+    "total_promessas":1,
+    "promessas_a_vista":1,
     "promessas_renegociacao":0
   },
   {
@@ -505,24 +529,24 @@
   },
   {
     "data_dialogo":"2026-11-09",
-    "segmento":"Não classificado",
-    "total_tentativas":null,
-    "total_atendimentos":1,
-    "total_alo":1,
-    "total_cpc":0,
-    "total_cpca":0,
-    "total_promessas":0,
-    "promessas_a_vista":0,
-    "promessas_renegociacao":0
-  },
-  {
-    "data_dialogo":"2026-11-09",
     "segmento":"Hard",
     "total_tentativas":null,
     "total_atendimentos":156,
     "total_alo":156,
     "total_cpc":3,
     "total_cpca":3,
+    "total_promessas":0,
+    "promessas_a_vista":0,
+    "promessas_renegociacao":0
+  },
+  {
+    "data_dialogo":"2026-11-09",
+    "segmento":"Não classificado",
+    "total_tentativas":null,
+    "total_atendimentos":1,
+    "total_alo":1,
+    "total_cpc":0,
+    "total_cpca":0,
     "total_promessas":0,
     "promessas_a_vista":0,
     "promessas_renegociacao":0
@@ -541,18 +565,6 @@
   },
   {
     "data_dialogo":"2026-11-07",
-    "segmento":"Hard",
-    "total_tentativas":null,
-    "total_atendimentos":104,
-    "total_alo":104,
-    "total_cpc":0,
-    "total_cpca":0,
-    "total_promessas":0,
-    "promessas_a_vista":0,
-    "promessas_renegociacao":0
-  },
-  {
-    "data_dialogo":"2026-11-07",
     "segmento":"Amigável",
     "total_tentativas":null,
     "total_atendimentos":1163,
@@ -562,6 +574,18 @@
     "total_promessas":5,
     "promessas_a_vista":4,
     "promessas_renegociacao":1
+  },
+  {
+    "data_dialogo":"2026-11-07",
+    "segmento":"Hard",
+    "total_tentativas":null,
+    "total_atendimentos":104,
+    "total_alo":104,
+    "total_cpc":0,
+    "total_cpca":0,
+    "total_promessas":0,
+    "promessas_a_vista":0,
+    "promessas_renegociacao":0
   },
   {
     "data_dialogo":"2026-11-06",
@@ -589,18 +613,6 @@
   },
   {
     "data_dialogo":"2026-11-05",
-    "segmento":"Hard",
-    "total_tentativas":null,
-    "total_atendimentos":207,
-    "total_alo":207,
-    "total_cpc":4,
-    "total_cpca":4,
-    "total_promessas":1,
-    "promessas_a_vista":1,
-    "promessas_renegociacao":0
-  },
-  {
-    "data_dialogo":"2026-11-05",
     "segmento":"Amigável",
     "total_tentativas":null,
     "total_atendimentos":2466,
@@ -624,13 +636,25 @@
     "promessas_renegociacao":0
   },
   {
-    "data_dialogo":"2026-11-04",
-    "segmento":"Não classificado",
+    "data_dialogo":"2026-11-05",
+    "segmento":"Hard",
     "total_tentativas":null,
-    "total_atendimentos":3,
-    "total_alo":3,
-    "total_cpc":0,
-    "total_cpca":0,
+    "total_atendimentos":207,
+    "total_alo":207,
+    "total_cpc":4,
+    "total_cpca":4,
+    "total_promessas":1,
+    "promessas_a_vista":1,
+    "promessas_renegociacao":0
+  },
+  {
+    "data_dialogo":"2026-11-04",
+    "segmento":"Hard",
+    "total_tentativas":null,
+    "total_atendimentos":206,
+    "total_alo":206,
+    "total_cpc":4,
+    "total_cpca":3,
     "total_promessas":0,
     "promessas_a_vista":0,
     "promessas_renegociacao":0
@@ -649,12 +673,12 @@
   },
   {
     "data_dialogo":"2026-11-04",
-    "segmento":"Hard",
+    "segmento":"Não classificado",
     "total_tentativas":null,
-    "total_atendimentos":206,
-    "total_alo":206,
-    "total_cpc":4,
-    "total_cpca":3,
+    "total_atendimentos":3,
+    "total_alo":3,
+    "total_cpc":0,
+    "total_cpca":0,
     "total_promessas":0,
     "promessas_a_vista":0,
     "promessas_renegociacao":0
@@ -685,6 +709,18 @@
   },
   {
     "data_dialogo":"2026-10-30",
+    "segmento":"Não classificado",
+    "total_tentativas":null,
+    "total_atendimentos":2,
+    "total_alo":2,
+    "total_cpc":0,
+    "total_cpca":0,
+    "total_promessas":0,
+    "promessas_a_vista":0,
+    "promessas_renegociacao":0
+  },
+  {
+    "data_dialogo":"2026-10-30",
     "segmento":"Hard",
     "total_tentativas":null,
     "total_atendimentos":6,
@@ -706,17 +742,5 @@
     "total_promessas":2,
     "promessas_a_vista":0,
     "promessas_renegociacao":2
-  },
-  {
-    "data_dialogo":"2026-10-30",
-    "segmento":"Não classificado",
-    "total_tentativas":null,
-    "total_atendimentos":2,
-    "total_alo":2,
-    "total_cpc":0,
-    "total_cpca":0,
-    "total_promessas":0,
-    "promessas_a_vista":0,
-    "promessas_renegociacao":0
   }
 ]
