@@ -1,5 +1,405 @@
 [
   {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"A. 61 a 90",
+    "tag_contrato":"No Tag",
+    "total_base_dia":1794,
+    "novos_entrantes":11,
+    "saidas_base":7,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"A. 61 a 90",
+    "tag_contrato":"renegotiation_ptp",
+    "total_base_dia":33,
+    "novos_entrantes":2,
+    "saidas_base":5,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"A. 61 a 90",
+    "tag_contrato":"renegotiaton_loan_unclear",
+    "total_base_dia":8051,
+    "novos_entrantes":0,
+    "saidas_base":32,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"A. 61 a 90",
+    "tag_contrato":"renegotiaton_yes",
+    "total_base_dia":21346,
+    "novos_entrantes":21,
+    "saidas_base":116,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"A. 61 a 90",
+    "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
+    "total_base_dia":18,
+    "novos_entrantes":0,
+    "saidas_base":20,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"B. 91 a 120",
+    "tag_contrato":"No Tag",
+    "total_base_dia":1619,
+    "novos_entrantes":27,
+    "saidas_base":7,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"B. 91 a 120",
+    "tag_contrato":"renegotiation_ptp",
+    "total_base_dia":35,
+    "novos_entrantes":7,
+    "saidas_base":5,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"B. 91 a 120",
+    "tag_contrato":"renegotiaton_loan_unclear",
+    "total_base_dia":8326,
+    "novos_entrantes":2,
+    "saidas_base":20,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"B. 91 a 120",
+    "tag_contrato":"renegotiaton_yes",
+    "total_base_dia":19168,
+    "novos_entrantes":31,
+    "saidas_base":63,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"B. 91 a 120",
+    "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
+    "total_base_dia":10,
+    "novos_entrantes":1,
+    "saidas_base":15,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"B. 91 a 120",
+    "tag_contrato":"renegotiaton_yes,renegotiaton_loan_unclear",
+    "total_base_dia":0,
+    "novos_entrantes":0,
+    "saidas_base":1,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"C. 121 a 180",
+    "tag_contrato":"No Tag",
+    "total_base_dia":2662,
+    "novos_entrantes":21,
+    "saidas_base":9,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"C. 121 a 180",
+    "tag_contrato":"renegotiation_ptp",
+    "total_base_dia":22,
+    "novos_entrantes":9,
+    "saidas_base":8,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"C. 121 a 180",
+    "tag_contrato":"renegotiaton_loan_unclear",
+    "total_base_dia":15112,
+    "novos_entrantes":0,
+    "saidas_base":39,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"C. 121 a 180",
+    "tag_contrato":"renegotiaton_yes",
+    "total_base_dia":33288,
+    "novos_entrantes":40,
+    "saidas_base":74,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"C. 121 a 180",
+    "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
+    "total_base_dia":10,
+    "novos_entrantes":0,
+    "saidas_base":12,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"D. 181 a 360",
+    "tag_contrato":"No Tag",
+    "total_base_dia":6621,
+    "novos_entrantes":24,
+    "saidas_base":4,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"D. 181 a 360",
+    "tag_contrato":"renegotiation_ptp",
+    "total_base_dia":22,
+    "novos_entrantes":3,
+    "saidas_base":12,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"D. 181 a 360",
+    "tag_contrato":"renegotiaton_loan_unclear",
+    "total_base_dia":30224,
+    "novos_entrantes":1,
+    "saidas_base":24,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"D. 181 a 360",
+    "tag_contrato":"renegotiaton_yes",
+    "total_base_dia":81732,
+    "novos_entrantes":86,
+    "saidas_base":141,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Amigável",
+    "faixa_atraso":"D. 181 a 360",
+    "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
+    "total_base_dia":11,
+    "novos_entrantes":1,
+    "saidas_base":14,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"E. 361 a 420",
+    "tag_contrato":"No Tag",
+    "total_base_dia":708,
+    "novos_entrantes":1,
+    "saidas_base":1,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"E. 361 a 420",
+    "tag_contrato":"renegotiation_ptp",
+    "total_base_dia":0,
+    "novos_entrantes":0,
+    "saidas_base":3,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"E. 361 a 420",
+    "tag_contrato":"renegotiaton_loan_unclear",
+    "total_base_dia":2746,
+    "novos_entrantes":0,
+    "saidas_base":5,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"E. 361 a 420",
+    "tag_contrato":"renegotiaton_yes",
+    "total_base_dia":9043,
+    "novos_entrantes":5,
+    "saidas_base":16,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"E. 361 a 420",
+    "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
+    "total_base_dia":5,
+    "novos_entrantes":1,
+    "saidas_base":2,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"F. 421 a 540",
+    "tag_contrato":"No Tag",
+    "total_base_dia":1252,
+    "novos_entrantes":0,
+    "saidas_base":1,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"F. 421 a 540",
+    "tag_contrato":"renegotiation_ptp",
+    "total_base_dia":0,
+    "novos_entrantes":0,
+    "saidas_base":2,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"F. 421 a 540",
+    "tag_contrato":"renegotiaton_loan_unclear",
+    "total_base_dia":2507,
+    "novos_entrantes":0,
+    "saidas_base":5,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"F. 421 a 540",
+    "tag_contrato":"renegotiaton_yes",
+    "total_base_dia":15493,
+    "novos_entrantes":7,
+    "saidas_base":19,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"F. 421 a 540",
+    "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
+    "total_base_dia":1,
+    "novos_entrantes":0,
+    "saidas_base":6,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"F. 421 a 540",
+    "tag_contrato":"renegotiaton_yes,renegotiaton_loan_unclear",
+    "total_base_dia":0,
+    "novos_entrantes":0,
+    "saidas_base":1,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"G. 541 a 720",
+    "tag_contrato":"No Tag",
+    "total_base_dia":1353,
+    "novos_entrantes":0,
+    "saidas_base":0,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"G. 541 a 720",
+    "tag_contrato":"renegotiation_ptp",
+    "total_base_dia":4,
+    "novos_entrantes":1,
+    "saidas_base":4,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"G. 541 a 720",
+    "tag_contrato":"renegotiation_ptp,renegotiaton_yes",
+    "total_base_dia":1,
+    "novos_entrantes":0,
+    "saidas_base":0,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"G. 541 a 720",
+    "tag_contrato":"renegotiaton_yes",
+    "total_base_dia":17383,
+    "novos_entrantes":9,
+    "saidas_base":21,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"G. 541 a 720",
+    "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
+    "total_base_dia":1,
+    "novos_entrantes":0,
+    "saidas_base":6,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"H. 721+",
+    "tag_contrato":"No Tag",
+    "total_base_dia":1794,
+    "novos_entrantes":0,
+    "saidas_base":2,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"H. 721+",
+    "tag_contrato":"renegotiation_ptp",
+    "total_base_dia":2,
+    "novos_entrantes":1,
+    "saidas_base":1,
+    "baixas_arquivo":0
+  },
+  {
+    "data_estoque":"2026-12-04",
+    "carteira":"Hard",
+    "faixa_atraso":"H. 721+",
+    "tag_contrato":"renegotiaton_yes",
+    "total_base_dia":25270,
+    "novos_entrantes":8,
+    "saidas_base":31,
+    "baixas_arquivo":0
+  },
+  {
     "data_estoque":"2026-12-03",
     "carteira":"Amigável",
     "faixa_atraso":"A. 61 a 90",
@@ -64,20 +464,20 @@
     "carteira":"Amigável",
     "faixa_atraso":"A. 61 a 90",
     "tag_contrato":"No Tag",
-    "total_base_dia":1835,
-    "novos_entrantes":19,
-    "saidas_base":5,
-    "baixas_arquivo":0
+    "total_base_dia":1782,
+    "novos_entrantes":6,
+    "saidas_base":1,
+    "baixas_arquivo":3
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Amigável",
     "faixa_atraso":"A. 61 a 90",
     "tag_contrato":"renegotiation_ptp",
-    "total_base_dia":26,
-    "novos_entrantes":1,
-    "saidas_base":2,
-    "baixas_arquivo":0
+    "total_base_dia":27,
+    "novos_entrantes":0,
+    "saidas_base":0,
+    "baixas_arquivo":1
   },
   {
     "data_estoque":"2026-12-03",
@@ -94,30 +494,30 @@
     "carteira":"Amigável",
     "faixa_atraso":"A. 61 a 90",
     "tag_contrato":"renegotiaton_loan_unclear",
-    "total_base_dia":8326,
+    "total_base_dia":8083,
     "novos_entrantes":0,
-    "saidas_base":19,
-    "baixas_arquivo":0
+    "saidas_base":1,
+    "baixas_arquivo":14
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Amigável",
     "faixa_atraso":"A. 61 a 90",
     "tag_contrato":"renegotiaton_yes",
-    "total_base_dia":22095,
-    "novos_entrantes":27,
-    "saidas_base":70,
-    "baixas_arquivo":2
+    "total_base_dia":21459,
+    "novos_entrantes":11,
+    "saidas_base":11,
+    "baixas_arquivo":42
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Amigável",
     "faixa_atraso":"A. 61 a 90",
     "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
-    "total_base_dia":33,
+    "total_base_dia":37,
     "novos_entrantes":0,
-    "saidas_base":8,
-    "baixas_arquivo":8
+    "saidas_base":0,
+    "baixas_arquivo":11
   },
   {
     "data_estoque":"2026-12-03",
@@ -174,10 +574,10 @@
     "carteira":"Amigável",
     "faixa_atraso":"B. 91 a 120",
     "tag_contrato":"No Tag",
-    "total_base_dia":1607,
-    "novos_entrantes":24,
-    "saidas_base":3,
-    "baixas_arquivo":0
+    "total_base_dia":1597,
+    "novos_entrantes":2,
+    "saidas_base":1,
+    "baixas_arquivo":3
   },
   {
     "data_estoque":"2026-12-03",
@@ -185,39 +585,39 @@
     "faixa_atraso":"B. 91 a 120",
     "tag_contrato":"renegotiation_ptp",
     "total_base_dia":27,
-    "novos_entrantes":3,
-    "saidas_base":3,
-    "baixas_arquivo":0
+    "novos_entrantes":0,
+    "saidas_base":0,
+    "baixas_arquivo":1
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Amigável",
     "faixa_atraso":"B. 91 a 120",
     "tag_contrato":"renegotiaton_loan_unclear",
-    "total_base_dia":8186,
+    "total_base_dia":8344,
     "novos_entrantes":1,
-    "saidas_base":11,
-    "baixas_arquivo":0
+    "saidas_base":0,
+    "baixas_arquivo":6
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Amigável",
     "faixa_atraso":"B. 91 a 120",
     "tag_contrato":"renegotiaton_yes",
-    "total_base_dia":19085,
-    "novos_entrantes":32,
-    "saidas_base":34,
-    "baixas_arquivo":0
+    "total_base_dia":19207,
+    "novos_entrantes":3,
+    "saidas_base":10,
+    "baixas_arquivo":29
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Amigável",
     "faixa_atraso":"B. 91 a 120",
     "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
-    "total_base_dia":24,
+    "total_base_dia":25,
     "novos_entrantes":0,
-    "saidas_base":6,
-    "baixas_arquivo":8
+    "saidas_base":0,
+    "baixas_arquivo":9
   },
   {
     "data_estoque":"2026-12-03",
@@ -274,19 +674,19 @@
     "carteira":"Amigável",
     "faixa_atraso":"C. 121 a 180",
     "tag_contrato":"No Tag",
-    "total_base_dia":2709,
-    "novos_entrantes":25,
-    "saidas_base":6,
-    "baixas_arquivo":0
+    "total_base_dia":2646,
+    "novos_entrantes":5,
+    "saidas_base":0,
+    "baixas_arquivo":4
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Amigável",
     "faixa_atraso":"C. 121 a 180",
     "tag_contrato":"renegotiation_ptp",
-    "total_base_dia":14,
-    "novos_entrantes":6,
-    "saidas_base":7,
+    "total_base_dia":16,
+    "novos_entrantes":1,
+    "saidas_base":0,
     "baixas_arquivo":0
   },
   {
@@ -294,30 +694,30 @@
     "carteira":"Amigável",
     "faixa_atraso":"C. 121 a 180",
     "tag_contrato":"renegotiaton_loan_unclear",
-    "total_base_dia":15450,
+    "total_base_dia":15151,
     "novos_entrantes":1,
-    "saidas_base":25,
-    "baixas_arquivo":0
+    "saidas_base":1,
+    "baixas_arquivo":12
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Amigável",
     "faixa_atraso":"C. 121 a 180",
     "tag_contrato":"renegotiaton_yes",
-    "total_base_dia":33889,
-    "novos_entrantes":41,
-    "saidas_base":40,
-    "baixas_arquivo":0
+    "total_base_dia":33335,
+    "novos_entrantes":3,
+    "saidas_base":9,
+    "baixas_arquivo":34
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Amigável",
     "faixa_atraso":"C. 121 a 180",
     "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
-    "total_base_dia":17,
+    "total_base_dia":19,
     "novos_entrantes":0,
-    "saidas_base":6,
-    "baixas_arquivo":6
+    "saidas_base":0,
+    "baixas_arquivo":5
   },
   {
     "data_estoque":"2026-12-03",
@@ -394,50 +794,50 @@
     "carteira":"Amigável",
     "faixa_atraso":"D. 181 a 360",
     "tag_contrato":"No Tag",
-    "total_base_dia":6525,
-    "novos_entrantes":26,
-    "saidas_base":1,
-    "baixas_arquivo":0
+    "total_base_dia":6586,
+    "novos_entrantes":7,
+    "saidas_base":2,
+    "baixas_arquivo":4
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Amigável",
     "faixa_atraso":"D. 181 a 360",
     "tag_contrato":"renegotiation_ptp",
-    "total_base_dia":26,
-    "novos_entrantes":3,
-    "saidas_base":7,
-    "baixas_arquivo":0
-  },
-  {
-    "data_estoque":"2026-12-03",
-    "carteira":"Amigável",
-    "faixa_atraso":"D. 181 a 360",
-    "tag_contrato":"renegotiaton_loan_unclear",
-    "total_base_dia":29798,
-    "novos_entrantes":3,
-    "saidas_base":13,
-    "baixas_arquivo":0
-  },
-  {
-    "data_estoque":"2026-12-03",
-    "carteira":"Amigável",
-    "faixa_atraso":"D. 181 a 360",
-    "tag_contrato":"renegotiaton_yes",
-    "total_base_dia":80699,
-    "novos_entrantes":86,
-    "saidas_base":77,
+    "total_base_dia":30,
+    "novos_entrantes":0,
+    "saidas_base":0,
     "baixas_arquivo":2
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Amigável",
     "faixa_atraso":"D. 181 a 360",
-    "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
-    "total_base_dia":24,
+    "tag_contrato":"renegotiaton_loan_unclear",
+    "total_base_dia":30247,
+    "novos_entrantes":2,
+    "saidas_base":0,
+    "baixas_arquivo":10
+  },
+  {
+    "data_estoque":"2026-12-03",
+    "carteira":"Amigável",
+    "faixa_atraso":"D. 181 a 360",
+    "tag_contrato":"renegotiaton_yes",
+    "total_base_dia":81802,
     "novos_entrantes":1,
-    "saidas_base":6,
-    "baixas_arquivo":8
+    "saidas_base":8,
+    "baixas_arquivo":69
+  },
+  {
+    "data_estoque":"2026-12-03",
+    "carteira":"Amigável",
+    "faixa_atraso":"D. 181 a 360",
+    "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
+    "total_base_dia":25,
+    "novos_entrantes":0,
+    "saidas_base":0,
+    "baixas_arquivo":7
   },
   {
     "data_estoque":"2026-12-03",
@@ -464,9 +864,9 @@
     "carteira":"Hard",
     "faixa_atraso":"E. 361 a 420",
     "tag_contrato":"No Tag",
-    "total_base_dia":724,
-    "novos_entrantes":1,
-    "saidas_base":1,
+    "total_base_dia":708,
+    "novos_entrantes":0,
+    "saidas_base":0,
     "baixas_arquivo":0
   },
   {
@@ -474,9 +874,9 @@
     "carteira":"Hard",
     "faixa_atraso":"E. 361 a 420",
     "tag_contrato":"renegotiation_ptp",
-    "total_base_dia":0,
+    "total_base_dia":3,
     "novos_entrantes":0,
-    "saidas_base":3,
+    "saidas_base":0,
     "baixas_arquivo":0
   },
   {
@@ -484,29 +884,29 @@
     "carteira":"Hard",
     "faixa_atraso":"E. 361 a 420",
     "tag_contrato":"renegotiaton_loan_unclear",
-    "total_base_dia":2820,
+    "total_base_dia":2751,
     "novos_entrantes":0,
-    "saidas_base":2,
-    "baixas_arquivo":0
+    "saidas_base":0,
+    "baixas_arquivo":3
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Hard",
     "faixa_atraso":"E. 361 a 420",
     "tag_contrato":"renegotiaton_yes",
-    "total_base_dia":9239,
-    "novos_entrantes":5,
-    "saidas_base":8,
-    "baixas_arquivo":0
+    "total_base_dia":9055,
+    "novos_entrantes":0,
+    "saidas_base":0,
+    "baixas_arquivo":10
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Hard",
     "faixa_atraso":"E. 361 a 420",
     "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
-    "total_base_dia":6,
-    "novos_entrantes":1,
-    "saidas_base":1,
+    "total_base_dia":5,
+    "novos_entrantes":0,
+    "saidas_base":0,
     "baixas_arquivo":1
   },
   {
@@ -536,7 +936,7 @@
     "tag_contrato":"No Tag",
     "total_base_dia":1252,
     "novos_entrantes":1,
-    "saidas_base":1,
+    "saidas_base":0,
     "baixas_arquivo":0
   },
   {
@@ -544,50 +944,50 @@
     "carteira":"Hard",
     "faixa_atraso":"F. 421 a 540",
     "tag_contrato":"renegotiation_ptp",
-    "total_base_dia":2,
+    "total_base_dia":3,
     "novos_entrantes":0,
-    "saidas_base":1,
-    "baixas_arquivo":0
+    "saidas_base":0,
+    "baixas_arquivo":1
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Hard",
     "faixa_atraso":"F. 421 a 540",
     "tag_contrato":"renegotiaton_loan_unclear",
-    "total_base_dia":2438,
+    "total_base_dia":2512,
     "novos_entrantes":0,
-    "saidas_base":3,
-    "baixas_arquivo":0
+    "saidas_base":0,
+    "baixas_arquivo":2
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Hard",
     "faixa_atraso":"F. 421 a 540",
     "tag_contrato":"renegotiaton_yes",
-    "total_base_dia":15436,
-    "novos_entrantes":9,
-    "saidas_base":10,
-    "baixas_arquivo":0
+    "total_base_dia":15505,
+    "novos_entrantes":3,
+    "saidas_base":0,
+    "baixas_arquivo":11
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Hard",
     "faixa_atraso":"F. 421 a 540",
     "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
-    "total_base_dia":4,
+    "total_base_dia":7,
     "novos_entrantes":0,
-    "saidas_base":2,
-    "baixas_arquivo":3
+    "saidas_base":0,
+    "baixas_arquivo":4
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Hard",
     "faixa_atraso":"F. 421 a 540",
     "tag_contrato":"renegotiaton_yes,renegotiaton_loan_unclear",
-    "total_base_dia":0,
+    "total_base_dia":1,
     "novos_entrantes":0,
-    "saidas_base":1,
-    "baixas_arquivo":0
+    "saidas_base":0,
+    "baixas_arquivo":1
   },
   {
     "data_estoque":"2026-12-03",
@@ -614,7 +1014,7 @@
     "carteira":"Hard",
     "faixa_atraso":"G. 541 a 720",
     "tag_contrato":"No Tag",
-    "total_base_dia":1339,
+    "total_base_dia":1350,
     "novos_entrantes":2,
     "saidas_base":0,
     "baixas_arquivo":0
@@ -624,9 +1024,9 @@
     "carteira":"Hard",
     "faixa_atraso":"G. 541 a 720",
     "tag_contrato":"renegotiation_ptp",
-    "total_base_dia":4,
+    "total_base_dia":7,
     "novos_entrantes":0,
-    "saidas_base":3,
+    "saidas_base":0,
     "baixas_arquivo":0
   },
   {
@@ -634,19 +1034,19 @@
     "carteira":"Hard",
     "faixa_atraso":"G. 541 a 720",
     "tag_contrato":"renegotiaton_yes",
-    "total_base_dia":17372,
-    "novos_entrantes":5,
-    "saidas_base":6,
-    "baixas_arquivo":0
+    "total_base_dia":17399,
+    "novos_entrantes":0,
+    "saidas_base":0,
+    "baixas_arquivo":13
   },
   {
     "data_estoque":"2026-12-03",
     "carteira":"Hard",
     "faixa_atraso":"G. 541 a 720",
     "tag_contrato":"renegotiaton_yes,renegotiation_ptp",
-    "total_base_dia":6,
+    "total_base_dia":7,
     "novos_entrantes":0,
-    "saidas_base":1,
+    "saidas_base":0,
     "baixas_arquivo":4
   },
   {
@@ -694,9 +1094,9 @@
     "carteira":"Hard",
     "faixa_atraso":"H. 721+",
     "tag_contrato":"No Tag",
-    "total_base_dia":1787,
+    "total_base_dia":1795,
     "novos_entrantes":0,
-    "saidas_base":2,
+    "saidas_base":0,
     "baixas_arquivo":0
   },
   {
@@ -704,9 +1104,9 @@
     "carteira":"Hard",
     "faixa_atraso":"H. 721+",
     "tag_contrato":"renegotiation_ptp",
-    "total_base_dia":1,
+    "total_base_dia":2,
     "novos_entrantes":0,
-    "saidas_base":1,
+    "saidas_base":0,
     "baixas_arquivo":0
   },
   {
@@ -714,10 +1114,10 @@
     "carteira":"Hard",
     "faixa_atraso":"H. 721+",
     "tag_contrato":"renegotiaton_yes",
-    "total_base_dia":25192,
-    "novos_entrantes":8,
-    "saidas_base":13,
-    "baixas_arquivo":0
+    "total_base_dia":25294,
+    "novos_entrantes":1,
+    "saidas_base":0,
+    "baixas_arquivo":16
   },
   {
     "data_estoque":"2026-12-02",
