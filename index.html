@@ -245,7 +245,7 @@
         .metas-icm-grid { display:grid; grid-template-columns:1fr; gap:16px; }
         .metas-icm-panel { padding:19px 18px 13px; overflow:hidden; }
         .metas-icm-panel h4 { font-size:16px; margin:0 0 3px; }
-        .metas-icm-chart { width:100%; height:350px; min-width:0; }
+        .metas-icm-chart { width:100%; height:390px; min-width:0; }
         .metas-icm-note { color:#9EA8CA; font-size:11px; margin-top:10px; }
         @media(max-width:1250px){.metas-summary{grid-template-columns:repeat(2,minmax(0,1fr));}.metas-scenarios{grid-template-columns:repeat(2,minmax(0,1fr));}}
         @media(max-width:850px){.metas-scenarios,.metas-bottom-grid{grid-template-columns:1fr;}.metas-summary{grid-template-columns:repeat(2,minmax(0,1fr));}}
@@ -802,7 +802,7 @@
         let rawHistorico = []; 
         let rawBaseChurn = [];
         let rawVoiceHist = [];
-        let horaAtualizacao = /*TOKEN_HORA*/"10/12/2026 às 15:32"/*FIM_TOKEN_HORA*/;
+        let horaAtualizacao = /*TOKEN_HORA*/"10/12/2026 às 15:39"/*FIM_TOKEN_HORA*/;
 
         function checarAutenticacao() {
             if (sessionStorage.getItem('ciclo_autenticado') === 'true') {
@@ -2128,15 +2128,22 @@ function renderVisaoHora() {
                         y.push(icm);
                         hover.push(`<b>${nome}</b> · ${metasDiaCurto(data)}<br>ICM acumulado: <b>${metasPercentual(icm)}</b><br>Realizado: ${metasDinheiro(acumulado)}`);
                     });
-                    return {type:'scatter',mode:'lines+markers',name:nome,x:datas,y,
+                    // Rótulos de ICM em todos os pontos; posições alternadas para reduzir sobreposição.
+                    const posicaoRotulo={PGMais:'bottom center',Anova:'top center',Rennov:'bottom center',TRC:'top center',Serasa:'middle right'};
+                    const posicaoInicial={PGMais:'bottom left',Anova:'top left',Rennov:'bottom right',TRC:'top right',Serasa:'middle right'};
+                    const posicoes=y.map((_,i)=>i===0 ? (posicaoInicial[nome]||'top center') : (posicaoRotulo[nome]||'top center'));
+                    return {type:'scatter',mode:'lines+markers+text',name:nome,x:datas,y,
                         line:{color:cores[nome]||'#C1A8F5',width:nome==='PGMais'?3.7:2.7},
                         marker:{size:nome==='PGMais'?7:6,color:cores[nome]||'#C1A8F5'},
+                        text:y.map(v=>Number.isFinite(v)?metasPercentual(v):''),
+                        textposition:posicoes,textfont:{size:10,color:cores[nome]||'#C1A8F5'},
+                        cliponaxis:false,
                         hovertext:hover,hovertemplate:'%{hovertext}<extra></extra>',
                         connectgaps:false};
                 });
                 const layout={
-                    autosize:true, height:350, paper_bgcolor:'rgba(0,0,0,0)', plot_bgcolor:'rgba(0,0,0,0)',
-                    margin:{l:56,r:18,t:64,b:46},
+                    autosize:true, height:390, paper_bgcolor:'rgba(0,0,0,0)', plot_bgcolor:'rgba(0,0,0,0)',
+                    margin:{l:56,r:26,t:72,b:48},
                     font:{family:'Outfit, sans-serif',color:'#DCE4F5',size:12},
                     xaxis:{type:'date',tickformat:'%d/%m',dtick:86400000,
                         showgrid:false,showline:true,linecolor:'rgba(255,255,255,.14)',
