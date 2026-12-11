@@ -1,5 +1,17 @@
 [
   {
+    "data_evento": "2026-12-10",
+    "faixa_hora": "16:00",
+    "carteira": "Amigável",
+    "canal": "RECEPTIVO",
+    "kpi_alo": 1,
+    "kpi_cpc": 1,
+    "kpi_cpca": 1,
+    "kpi_acordos": 1,
+    "kpi_promessas": 0,
+    "kpi_renegociacao": 1
+  },
+  {
     "data_evento": "2026-12-09",
     "faixa_hora": "11:00",
     "carteira": "Amigável",
