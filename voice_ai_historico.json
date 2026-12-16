@@ -1,5 +1,16 @@
 [
   {
+    "data_dialogo":"2026-12-15",
+    "total_atendimentos":5463,
+    "total_alo":5463,
+    "total_cpc":432,
+    "total_cpca":424,
+    "total_promessas":40,
+    "promessas_a_vista":29,
+    "promessas_renegociacao":11,
+    "promessas_nao_classificadas":0
+  },
+  {
     "data_dialogo":"2026-12-14",
     "total_atendimentos":4919,
     "total_alo":4919,
